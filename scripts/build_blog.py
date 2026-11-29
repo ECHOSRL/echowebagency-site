@@ -160,9 +160,9 @@ NAV = '''<nav aria-label="Navigazione principale">
       <li><a href="/affiancamento-misurazione">Affiancamento e misurazione</a></li>
     </ul></li>
     <li><a href="/#metodo">Metodo</a></li>
-    <li class="nav-drop"><a href="/settori/moda" class="nav-drop-toggle" aria-haspopup="true">Settori <span aria-hidden="true">▾</span></a><ul class="nav-drop-menu">
-      <li><a href="/settori/moda">Moda, tessile e maglieria</a></li>
+    <li class="nav-drop"><a href="/settori/manifattura" class="nav-drop-toggle" aria-haspopup="true">Settori <span aria-hidden="true">▾</span></a><ul class="nav-drop-menu">
       <li><a href="/settori/manifattura">PMI manifatturiere</a></li>
+      <li><a href="/settori/moda">Moda, tessile e maglieria</a></li>
     </ul></li>
     <li><a href="/casi-studio">Casi studio</a></li>
     <li><a href="/chi-siamo">Chi siamo</a></li>
@@ -318,7 +318,7 @@ def render_index(articles: list) -> str:
     url = f"{SITE}/blog/"
     body = head(
         title="Blog Echo — Processi, formazione e AI nelle PMI manifatturiere",
-        description="Note di lavoro su processi, formazione e intelligenza artificiale nelle PMI manifatturiere della moda, del tessile e della maglieria. Di Silvia Rinaldi ed Echo S.r.l.",
+        description="Note di lavoro su processi, formazione e intelligenza artificiale nelle PMI manifatturiere italiane, con esperienza specifica nella moda, nel tessile e nella maglieria. Di Silvia Rinaldi ed Echo S.r.l.",
         url=url,
     )
     body += NAV
