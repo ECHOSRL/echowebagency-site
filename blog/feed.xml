@@ -3,8 +3,22 @@
 <channel>
   <title>Blog Echo S.r.l.</title>
   <link>https://www.echo.srl/blog/</link>
-  <description>Formazione, visione e comunicazione. Progetti e riflessioni di Silvia Rinaldi ed Echo.</description>
+  <description>Processi, formazione e intelligenza artificiale nelle PMI manifatturiere. Note di lavoro di Silvia Rinaldi ed Echo S.r.l.</description>
   <language>it-IT</language>
+  <item>
+    <title>Come introdurre l’AI in una PMI manifatturiera: da dove partire</title>
+    <link>https://www.echo.srl/blog/introdurre-ai-pmi-manifatturiera-da-dove-partire</link>
+    <guid isPermaLink="true">https://www.echo.srl/blog/introdurre-ai-pmi-manifatturiera-da-dove-partire</guid>
+    <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+    <description>Da dove parte una PMI manifatturiera che vuole usare l’intelligenza artificiale: analisi dei processi, un problema misurabile, regole d’uso, prova in piccolo e misura.</description>
+  </item>
+  <item>
+    <title>AI in una PMI manifatturiera: consulente, software house o centro di competenza?</title>
+    <link>https://www.echo.srl/blog/consulente-ai-software-house-o-centro-di-competenza</link>
+    <guid isPermaLink="true">https://www.echo.srl/blog/consulente-ai-software-house-o-centro-di-competenza</guid>
+    <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+    <description>A chi rivolgersi per introdurre l’AI in una PMI manifatturiera: software house, specialista di AI industriale, centro di competenza o consulente di processo. Quando serve ciascuno.</description>
+  </item>
   <item>
     <title>Rischi dell’AI non governata in azienda</title>
     <link>https://www.echo.srl/blog/rischi-intelligenza-artificiale-azienda</link>

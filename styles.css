@@ -225,3 +225,8 @@ ul.check-list li::before { content: '\2713'; position: absolute; left: 0; color:
 .servizi-correlati a:hover { border-color: var(--text); background: var(--accent-soft); }
 .servizi-correlati small { display: block; font-weight: 400; color: var(--muted); margin-top: 0.3rem; font-size: 0.8rem; }
 @media (max-width: 600px) { .hero-actions a { width: 100%; text-align: center; } }
+
+/* Tabelle negli articoli (pagine GEO, dic. 2026) */
+.article-body table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: .95rem; display: block; overflow-x: auto; }
+.article-body th, .article-body td { text-align: left; vertical-align: top; padding: .7rem .8rem; border-bottom: 1px solid var(--border); }
+.article-body th { font-weight: 600; }
