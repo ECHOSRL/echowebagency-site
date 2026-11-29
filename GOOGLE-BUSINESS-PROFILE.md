@@ -3,7 +3,7 @@
 **Ultimo aggiornamento:** 3 luglio 2026
 **Scopo:** setup/ottimizzazione della scheda Google Business Profile per farsi trovare su Google Maps e sul lato destro della SERP (soprattutto sul brand). La verifica finale (SMS/cartolina) va fatta da Silvia.
 
-> ⚠️ Se esiste già una scheda "Echo Web Agency", va rivendicata e **rinominata in "Echo S.r.l."** (coerenza col nuovo brand). Non crearne una doppia: Google penalizza i duplicati.
+> ⚠️ Se esiste già una scheda "Echo S.r.l.", va rivendicata e **rinominata in "Echo S.r.l."** (coerenza col nuovo brand). Non crearne una doppia: Google penalizza i duplicati.
 
 ---
 

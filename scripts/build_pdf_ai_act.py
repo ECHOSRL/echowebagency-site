@@ -37,7 +37,7 @@ def header_footer(canvas, doc):
     # Footer
     canvas.setFillColor(MUTED)
     canvas.setFont("Helvetica", 8)
-    canvas.drawString(2 * cm, 1.2 * cm, "Echo S.r.l. — info@echowebagency.it — echo.srl")
+    canvas.drawString(2 * cm, 1.2 * cm, "Echo S.r.l. — info@echo.srl — echo.srl")
     canvas.drawRightString(A4[0] - 2 * cm, 1.2 * cm, f"Pag. {doc.page}")
     # Top accent line
     canvas.setStrokeColor(ACCENT)
@@ -314,7 +314,7 @@ story.append(Spacer(1, 0.5 * cm))
 story.append(Paragraph("Contatti", H2))
 story.append(Paragraph(
     "<b>Silvia Rinaldi</b> — Founder, Echo S.r.l.<br/>"
-    "Email: info@echowebagency.it<br/>"
+    "Email: info@echo.srl<br/>"
     "Sito: echo.srl<br/>"
     "Sede: Via Lelio e Fausto Socini 32/B, 42121 Reggio Emilia (RE)<br/>"
     "Tel: +39 351 7027294",
