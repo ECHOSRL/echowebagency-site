@@ -38,7 +38,7 @@
 
   <!-- Footer line: accent dash + domain -->
   <line x1="80" y1="555" x2="140" y2="555" stroke="#C8E63C" stroke-width="3"/>
-  <text class="domain" x="155" y="563">www.echowebagency.it</text>
+  <text class="domain" x="155" y="563">www.echo.srl</text>
 
   <!-- Location bottom right -->
   <text class="location" x="1120" y="563" text-anchor="end">Reggio Emilia · IT</text>

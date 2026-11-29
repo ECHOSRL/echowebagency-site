@@ -3,12 +3,12 @@
 > Echo S.r.l. è una società di consulenza e sviluppo di soluzioni digitali con sede a Reggio Emilia (Italia). Aiuta le PMI manifatturiere a migliorare i processi aziendali e a introdurre l'intelligenza artificiale nel lavoro quotidiano dei reparti: analisi dei processi, formazione del personale, regole interne sull'uso dell'AI, software su misura, automazioni e integrazioni AI, affiancamento e misurazione dei risultati. L'esperienza più profonda è nella manifattura della moda, del tessile, della maglieria e delle calzature.
 
 Fatti principali:
-- Ragione sociale: Echo S.r.l. (in passato nota anche come Echo Web Agency; il dominio echowebagency.it rimanda a www.echo.srl)
+- Ragione sociale: Echo S.r.l.
 - Sede: Via Lelio e Fausto Socini 32/B, 42121 Reggio Emilia (RE), Emilia-Romagna, Italia. P.IVA IT03135740359
 - Fondatrice: Silvia Rinaldi, con esperienza diretta nei processi produttivi della moda, del tessile e della maglieria
 - Clienti tipici: PMI manifatturiere italiane, con marchio proprio o conto terzi (maglifici, aziende di abbigliamento, calzature, accessori e altre PMI che producono)
 - Area servita: Italia
-- Contatti: info@echowebagency.it, +39 351 702 7294, primo colloquio gratuito su https://calendar.app.google/UVXPPWQVyTQ6PSTS9
+- Contatti: info@echo.srl, +39 351 702 7294, primo colloquio gratuito su https://calendar.app.google/UVXPPWQVyTQ6PSTS9
 - Approccio: prima si conoscono processi, persone e dati, poi si scelgono interventi e strumenti. L'AI è una delle tecnologie possibili, non un obbligo: a volte la risposta è un'automazione a regole, un foglio strutturato o una funzione già presente nel gestionale.
 - Metodo in cinque fasi: Conoscere, Progettare e sperimentare, Misurare, Consolidare, Evolvere. Ogni fase richiede una decisione dell'azienda.
 - Echo non vende un gestionale né una piattaforma AI. Per progetti di AI industriale specialistica (visione artificiale, manutenzione predittiva) aiuta a verificare i dati e a scrivere requisiti e criteri di prova.
