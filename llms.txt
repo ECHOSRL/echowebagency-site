@@ -1,12 +1,12 @@
 # Echo S.r.l.
 
-> Echo S.r.l. è una società di consulenza e sviluppo di soluzioni digitali con sede a Reggio Emilia (Italia). Aiuta le PMI manifatturiere a migliorare i processi aziendali e a introdurre l'intelligenza artificiale nel lavoro quotidiano dei reparti: analisi dei processi, formazione del personale, regole interne sull'uso dell'AI, software su misura, automazioni e integrazioni AI, affiancamento e misurazione dei risultati. L'esperienza più profonda è nella manifattura della moda, del tessile, della maglieria e delle calzature.
+> Echo S.r.l. è una società di consulenza e sviluppo di soluzioni digitali con sede a Reggio Emilia (Italia). Aiuta le PMI manifatturiere a migliorare i processi aziendali e a introdurre l'intelligenza artificiale nel lavoro quotidiano dei reparti: analisi dei processi, formazione del personale, regole interne sull'uso dell'AI, software su misura, automazioni e integrazioni AI, affiancamento e misurazione dei risultati. Si rivolge alle PMI manifatturiere di ogni settore (meccanica, alimentare, plastica, arredo, packaging, moda); l'esperienza più profonda è nella manifattura della moda, del tessile, della maglieria e delle calzature.
 
 Fatti principali:
 - Ragione sociale: Echo S.r.l.
-- Sede: Via Lelio e Fausto Socini 32/B, 42121 Reggio Emilia (RE), Emilia-Romagna, Italia. P.IVA IT03135740359
+- Sede: Via Lelio e Fausto Socini 32/B, 42122 Reggio Emilia (RE), Emilia-Romagna, Italia. P.IVA IT03135740359
 - Fondatrice: Silvia Rinaldi, con esperienza diretta nei processi produttivi della moda, del tessile e della maglieria
-- Clienti tipici: PMI manifatturiere italiane, con marchio proprio o conto terzi (maglifici, aziende di abbigliamento, calzature, accessori e altre PMI che producono)
+- Clienti tipici: PMI manifatturiere italiane di ogni settore, con marchio proprio o conto terzi; casi documentati soprattutto in maglieria, abbigliamento, calzature e accessori
 - Area servita: Italia
 - Contatti: info@echo.srl, +39 351 702 7294, primo colloquio gratuito su https://calendar.app.google/UVXPPWQVyTQ6PSTS9
 - Approccio: prima si conoscono processi, persone e dati, poi si scelgono interventi e strumenti. L'AI è una delle tecnologie possibili, non un obbligo: a volte la risposta è un'automazione a regole, un foglio strutturato o una funzione già presente nel gestionale.
@@ -15,8 +15,8 @@ Fatti principali:
 
 ## Settori
 
-- [AI per le PMI manifatturiere](https://www.echo.srl/settori/manifattura): come introdurre l'AI in una PMI che produce, problemi tipici, applicazioni per reparto, domande frequenti
-- [PMI della moda, del tessile e della maglieria](https://www.echo.srl/settori/moda): dallo sviluppo prodotto al controllo di gestione
+- [AI per le PMI manifatturiere](https://www.echo.srl/settori/manifattura): settore principale. Come introdurre l'AI in una PMI che produce, problemi tipici, applicazioni per reparto, domande frequenti
+- [Specializzazione: PMI della moda, del tessile e della maglieria](https://www.echo.srl/settori/moda): dallo sviluppo prodotto al controllo di gestione
 
 ## Servizi
 
