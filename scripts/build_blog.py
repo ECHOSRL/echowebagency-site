@@ -160,7 +160,10 @@ NAV = '''<nav aria-label="Navigazione principale">
       <li><a href="/affiancamento-misurazione">Affiancamento e misurazione</a></li>
     </ul></li>
     <li><a href="/#metodo">Metodo</a></li>
-    <li><a href="/settori/moda">Moda</a></li>
+    <li class="nav-drop"><a href="/settori/moda" class="nav-drop-toggle" aria-haspopup="true">Settori <span aria-hidden="true">▾</span></a><ul class="nav-drop-menu">
+      <li><a href="/settori/moda">Moda, tessile e maglieria</a></li>
+      <li><a href="/settori/manifattura">PMI manifatturiere</a></li>
+    </ul></li>
     <li><a href="/casi-studio">Casi studio</a></li>
     <li><a href="/chi-siamo">Chi siamo</a></li>
     <li><a href="/blog/">Blog</a></li>
@@ -314,8 +317,8 @@ def render_article(fm: dict) -> str:
 def render_index(articles: list) -> str:
     url = f"{SITE}/blog/"
     body = head(
-        title="Blog Echo — Formazione, visione e comunicazione",
-        description="Progetti e riflessioni su formazione, visione e comunicazione. Persone, prodotto e digitale nel lavoro di Echo e Silvia Rinaldi.",
+        title="Blog Echo — Processi, formazione e AI nelle PMI manifatturiere",
+        description="Note di lavoro su processi, formazione e intelligenza artificiale nelle PMI manifatturiere della moda, del tessile e della maglieria. Di Silvia Rinaldi ed Echo S.r.l.",
         url=url,
     )
     body += NAV
@@ -324,7 +327,7 @@ def render_index(articles: list) -> str:
   <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; Blog</nav>
   <p class="eyebrow">Note di lavoro</p>
   <h1>Blog<br><em>Echo</em></h1>
-  <p class="intro">Persone, prodotto e digitale. Racconti dai progetti e riflessioni su formazione, visione e comunicazione, per chi vuole far crescere il valore del proprio lavoro.</p>
+  <p class="intro">Note di lavoro su processi, formazione e intelligenza artificiale nelle PMI manifatturiere, a partire dalla moda, dal tessile e dalla maglieria.</p>
 </section>
 
 <section class="article-list">
@@ -360,7 +363,7 @@ def render_rss(articles: list) -> str:
 <channel>
   <title>Blog Echo S.r.l.</title>
   <link>{SITE}/blog/</link>
-  <description>Formazione, visione e comunicazione. Progetti e riflessioni di Silvia Rinaldi ed Echo.</description>
+  <description>Processi, formazione e intelligenza artificiale nelle PMI manifatturiere. Note di lavoro di Silvia Rinaldi ed Echo S.r.l.</description>
   <language>it-IT</language>
 {chr(10).join(items)}
 </channel>
