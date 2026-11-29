@@ -322,7 +322,7 @@ story.append(Paragraph(
 ))
 story.append(Spacer(1, 0.5 * cm))
 story.append(Paragraph(
-    "Trenta minuti di call gratuita: <b>https://calendly.com/echowebagency-info/formazione</b>",
+    "Trenta minuti di call gratuita: <b>https://calendar.app.google/UVXPPWQVyTQ6PSTS9</b>",
     CALLOUT,
 ))
 story.append(Spacer(1, 1 * cm))
