@@ -78,6 +78,7 @@
     { "source": "/casi-reali/:slug*", "destination": "/casi-studio", "permanent": true },
     { "source": "/consulenza", "destination": "/consulenza-processi", "permanent": true },
     { "source": "/assessment", "destination": "/ai-readiness-audit", "permanent": true },
+    { "source": "/formazione", "destination": "/formazione-ai", "permanent": true },
     { "source": "/casi-studio/maglificio-pmi-emilia", "destination": "/casi-studio/maglificio-conto-terzi-pratese", "permanent": true },
     { "source": "/casi-studio/maison-knit-luxury", "destination": "/casi-studio/maglificio-conto-terzi-pratese", "permanent": true }
   ]
