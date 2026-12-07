@@ -230,3 +230,12 @@ ul.check-list li::before { content: '\2713'; position: absolute; left: 0; color:
 .article-body table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: .95rem; display: block; overflow-x: auto; }
 .article-body th, .article-body td { text-align: left; vertical-align: top; padding: .7rem .8rem; border-bottom: 1px solid var(--border); }
 .article-body th { font-weight: 600; }
+
+/* Tabella "Risultati misurati" nei casi studio (dic. 2026) */
+.risultati-misurati { width: 100%; border-collapse: collapse; margin: 1.25rem 0 .75rem; font-size: .95rem; }
+.risultati-misurati caption { caption-side: top; text-align: left; font-size: .85rem; color: var(--muted); padding-bottom: .5rem; font-style: italic; }
+.risultati-misurati th, .risultati-misurati td { text-align: left; vertical-align: top; padding: .75rem .9rem; border-bottom: 1px solid var(--border); }
+.risultati-misurati thead th { font-weight: 600; font-size: .85rem; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); border-bottom: 2px solid var(--text); }
+.risultati-misurati tbody th { font-weight: 500; font-family: var(--font-serif); color: var(--text); }
+.risultati-misurati tbody tr:last-child th, .risultati-misurati tbody tr:last-child td { border-bottom: none; }
+.risultati-nota { font-size: .875rem; color: var(--muted); line-height: 1.6; font-style: italic; margin: .25rem 0 1.25rem; }
