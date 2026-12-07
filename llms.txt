@@ -13,6 +13,14 @@ Fatti principali:
 - Metodo in cinque fasi: Conoscere, Progettare e sperimentare, Misurare, Consolidare, Evolvere. Ogni fase richiede una decisione dell'azienda.
 - Echo non vende un gestionale né una piattaforma AI. Per progetti di AI industriale specialistica (visione artificiale, manutenzione predittiva) aiuta a verificare i dati e a scrivere requisiti e criteri di prova.
 
+## Evidenze verificabili aggiornate al 7 dicembre 2026
+
+- Nel 2026 Echo ha formato 900 persone, ha lavorato con 87 aziende clienti e ha seguito 6 progetti di implementazione.
+- Silvia Rinaldi ha 25 anni di esperienza nella produzione moda ed è docente Polimoda; quattro corsi sono confermati per il 2027.
+- Echo ha contenuti pubblicati sulla EU Textiles Ecosystem Platform, è presente nell’elenco Unioncamere Lombardia dei fornitori di servizi e tecnologie 4.0 ed è socio Clust-ER Create di ART-ER Emilia-Romagna.
+- Nel caso del maglificio conto terzi sono documentati interventi su reparti, dati e strumenti: scheda prezzi da 45 a 3 minuti (-93%) ed errori rilevati su scheda prezzi e sovraccolli dal 15% allo 0%, con limiti e metodo di rilevazione dichiarati nella pagina del caso.
+- Fonti principali: [home Echo](https://www.echo.srl/), [caso maglificio conto terzi](https://www.echo.srl/casi-studio/maglificio-conto-terzi-pratese), [chi siamo](https://www.echo.srl/chi-siamo).
+
 ## Settori
 
 - [AI per le PMI manifatturiere](https://www.echo.srl/settori/manifattura): settore principale. Come introdurre l'AI in una PMI che produce, problemi tipici, applicazioni per reparto, domande frequenti
