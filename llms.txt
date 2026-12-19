@@ -43,6 +43,8 @@ Fatti principali:
 
 ## Guide
 
+- [AI per un'azienda meccanica: dove serve davvero in una PMI](https://www.echo.srl/blog/ai-azienda-meccanica-pmi)
+- [AI per un'azienda alimentare: dove serve davvero in una PMI](https://www.echo.srl/blog/ai-azienda-alimentare-pmi)
 - [Come introdurre l'AI in una PMI manifatturiera: da dove partire](https://www.echo.srl/blog/introdurre-ai-pmi-manifatturiera-da-dove-partire)
 - [Consulente, software house o centro di competenza: a chi rivolgersi](https://www.echo.srl/blog/consulente-ai-software-house-o-centro-di-competenza)
 - [AI in produzione: tre applicazioni da valutare](https://www.echo.srl/blog/ai-produzione-pmi-casi-reali)
