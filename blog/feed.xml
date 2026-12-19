@@ -3,8 +3,22 @@
 <channel>
   <title>Blog Echo S.r.l.</title>
   <link>https://www.echo.srl/blog/</link>
-  <description>Processi, formazione e intelligenza artificiale nelle PMI manifatturiere. Note di lavoro di Silvia Rinaldi ed Echo S.r.l.</description>
+  <description>Processi, formazione e intelligenza artificiale nelle PMI manifatturiere del tessile, della moda e del beauty. Note di lavoro di Silvia Rinaldi ed Echo S.r.l.</description>
   <language>it-IT</language>
+  <item>
+    <title>AI per un’azienda tessile: dove serve davvero in una PMI</title>
+    <link>https://www.echo.srl/blog/ai-azienda-tessile-pmi</link>
+    <guid isPermaLink="true">https://www.echo.srl/blog/ai-azienda-tessile-pmi</guid>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Dove l’intelligenza artificiale aiuta una PMI tessile, di maglieria o di abbigliamento: campionario e schede tecniche, costi e preventivi, ordini e spedizioni, qualità e conoscenza di reparto. Con metodo, regole e misure.</description>
+  </item>
+  <item>
+    <title>AI per un’azienda cosmetica: dove serve davvero in una PMI</title>
+    <link>https://www.echo.srl/blog/ai-azienda-cosmetica-pmi</link>
+    <guid isPermaLink="true">https://www.echo.srl/blog/ai-azienda-cosmetica-pmi</guid>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Dove l’intelligenza artificiale aiuta una PMI cosmetica o beauty, con marchio proprio o conto terzi: laboratorio e schede tecniche, qualità e documentazione, questionari dei clienti, ordini. Con metodo, regole e misure.</description>
+  </item>
   <item>
     <title>Come introdurre l’AI in una PMI manifatturiera: da dove partire</title>
     <link>https://www.echo.srl/blog/introdurre-ai-pmi-manifatturiera-da-dove-partire</link>
