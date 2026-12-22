@@ -107,18 +107,18 @@
   </figure>
 </header>
 
-<!-- ===== ECHO NEL 2026 ===== -->
+<!-- ===== ECHO IN NUMERI ===== -->
 <section class="section echo-numeri" id="numeri-2026" aria-labelledby="numeri-2026-title">
-  <p class="section-label">Echo nel 2026</p>
-  <h2 class="section-title" id="numeri-2026-title">Numeri del nostro anno.<br><em>Formazione e implementazione nei reparti.</em></h2>
+  <p class="section-label">Echo in numeri</p>
+  <h2 class="section-title" id="numeri-2026-title">I numeri del nostro lavoro.<br><em>Formazione e implementazione nei reparti.</em></h2>
   <ul class="numeri-grid">
-    <li class="numero-tile"><span class="numero-val" data-count-to="900" aria-label="900 persone formate">0</span><span class="numero-label">persone formate sull’AI nei processi</span></li>
-    <li class="numero-tile"><span class="numero-val" data-count-to="87" aria-label="87 aziende cliente">0</span><span class="numero-label">aziende cliente di formazione</span></li>
+    <li class="numero-tile"><span class="numero-val" data-count-to="5000" data-suffix="+" aria-label="oltre 5.000 persone formate">0</span><span class="numero-label">persone formate sull’AI nei processi</span></li>
+    <li class="numero-tile"><span class="numero-val" data-count-to="50" data-suffix="+" aria-label="oltre 50 aziende clienti">0</span><span class="numero-label">aziende clienti</span></li>
     <li class="numero-tile"><span class="numero-val" data-count-to="6" aria-label="6 progetti di implementazione">0</span><span class="numero-label">progetti di implementazione AI attivi o consegnati</span></li>
     <li class="numero-tile"><span class="numero-val" data-count-to="18" aria-label="18 studenti del primo corso al Polimoda">0</span><span class="numero-label">studenti del primo corso al Polimoda</span></li>
     <li class="numero-tile"><span class="numero-val" data-count-to="4" aria-label="4 corsi confermati al Polimoda per il 2027">0</span><span class="numero-label">corsi confermati al Polimoda per il 2027</span></li>
   </ul>
-  <p class="section-body numeri-nota">Formazione erogata in aula, affiancamento uno a uno e corso al Polimoda. Ogni azienda cliente è contata una sola volta. Fonte: registri interni Echo 2026.</p>
+  <p class="section-body numeri-nota">Formazione erogata in aula, affiancamento uno a uno e corso al Polimoda. Fonte: dati interni Echo.</p>
 </section>
 
 <!-- ===== 01 PROBLEMI ===== -->
@@ -290,13 +290,16 @@
 </footer>
 
 <script>
-/* Count-up per le tiles di "Echo nel 2026" */
+/* Count-up per le tiles di "Echo in numeri" */
 (function () {
   var nums = document.querySelectorAll('.numero-val[data-count-to]');
   if (!nums.length) return;
+  var format = function (el, v) {
+    return v.toString().replace(/\B(?=(\d{3})+$)/g, '.') + (el.getAttribute('data-suffix') || '');
+  };
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce || !('IntersectionObserver' in window)) {
-    nums.forEach(function (n) { n.textContent = n.getAttribute('data-count-to'); });
+    nums.forEach(function (n) { n.textContent = format(n, parseInt(n.getAttribute('data-count-to'), 10)); });
     return;
   }
   var ease = function (t) { return 1 - Math.pow(1 - t, 3); };
@@ -307,9 +310,9 @@
     var step = function (ts) {
       if (start === null) start = ts;
       var p = Math.min((ts - start) / duration, 1);
-      el.textContent = Math.round(ease(p) * target).toString();
+      el.textContent = format(el, Math.round(ease(p) * target));
       if (p < 1) requestAnimationFrame(step);
-      else el.textContent = target.toString();
+      else el.textContent = format(el, target);
     };
     requestAnimationFrame(step);
   };
