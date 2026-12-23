@@ -31,6 +31,7 @@ Fatti principali:
 - [Assessment e analisi dei processi aziendali](https://www.echo.srl/ai-readiness-audit): fotografia condivisa di processi, persone, dati e sistemi, con priorità motivate e requisiti
 - [Consulenza per il miglioramento dei processi](https://www.echo.srl/consulenza-processi): dalle priorità a una roadmap con responsabilità e indicatori
 - [Formazione AI e digitale](https://www.echo.srl/formazione-ai): percorsi pratici sui documenti e sulle attività dei reparti, con regole d'uso e inquadramento AI Act
+- [Calendario corsi 2027](https://www.echo.srl/calendario-corsi): corsi online per chi lavora nella moda, in diretta il martedì alle 18:00 o registrati su Echo Fashion Network
 - [Software su misura, automazioni e integrazioni AI](https://www.echo.srl/integrazione-ai): strumenti costruiti sui file e sui gestionali già in uso
 - [Affiancamento e misurazione dei risultati](https://www.echo.srl/affiancamento-misurazione): primi utilizzi accompagnati e verifica con indicatori fissati prima di partire
 - [Governance AI](https://www.echo.srl/governance-ai): regole interne sull'uso dell'AI e alfabetizzazione del personale
