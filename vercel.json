@@ -44,7 +44,6 @@
   ],
 
   "redirects": [
-    { "source": "/settori/manifattura", "destination": "/settori/moda", "permanent": true },
     {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "echowebagency.it" }],
@@ -59,7 +58,7 @@
     },
     { "source": "/soluzioni", "destination": "/#servizi", "permanent": true },
     { "source": "/soluzioni/:slug*", "destination": "/#metodo", "permanent": true },
-    { "source": "/settori", "destination": "/settori/moda", "permanent": true },
+    { "source": "/settori", "destination": "/settori/manifattura", "permanent": true },
     { "source": "/risorse", "destination": "/#contatti", "permanent": true },
     { "source": "/risorse/:slug*", "destination": "/#contatti", "permanent": true },
     { "source": "/metodo", "destination": "/#metodo", "permanent": true },
