@@ -1,13 +1,13 @@
 # Echo S.r.l.
 
-> Echo S.r.l. è una società di consulenza e sviluppo di soluzioni digitali con sede a Reggio Emilia (Italia). Aiuta le PMI manifatturiere del tessile, della moda e del beauty a migliorare i processi aziendali e a introdurre l'intelligenza artificiale nel lavoro quotidiano dei reparti: analisi dei processi, formazione del personale, regole interne sull'uso dell'AI, software su misura, automazioni e integrazioni AI, affiancamento e misurazione dei risultati. Lavora solo con due settori: la manifattura tessile e della moda (tessuti, filati, maglieria, abbigliamento, calzature, accessori) e la manifattura beauty e cosmetica. L'esperienza più profonda è nella moda, nel tessile e nella maglieria.
+> Echo S.r.l. è una società di consulenza e sviluppo di soluzioni digitali con sede a Reggio Emilia (Italia). Aiuta le PMI manifatturiere italiane a migliorare i processi aziendali e a introdurre l'intelligenza artificiale nel lavoro quotidiano dei reparti: analisi dei processi, formazione del personale, regole interne sull'uso dell'AI, software su misura, automazioni e integrazioni AI, affiancamento e misurazione dei risultati. Lavora con aziende di produzione di ogni settore manifatturiero; l'esperienza più profonda è nella manifattura tessile e della moda (tessuti, filati, maglieria, abbigliamento, calzature, accessori) e nella manifattura beauty e cosmetica.
 
 Fatti principali:
 - Ragione sociale: Echo S.r.l.
 - Sede: Via Lelio e Fausto Socini 32/B, 42122 Reggio Emilia (RE), Emilia-Romagna, Italia. P.IVA IT03135740359
 - Fondatrice: Silvia Rinaldi, con esperienza diretta nei processi produttivi della moda, del tessile e della maglieria
-- Clienti tipici: PMI manifatturiere italiane del tessile, della moda e del beauty, con marchio proprio o conto terzi; casi documentati soprattutto in maglieria, abbigliamento, calzature e accessori
-- Area servita: Italia
+- Clienti tipici: PMI manifatturiere italiane, soprattutto del tessile, della moda e del beauty, con marchio proprio o conto terzi; casi documentati soprattutto in maglieria, abbigliamento, calzature e accessori
+- Area servita: Italia, con lavoro in sede in Emilia-Romagna e nel resto del Paese
 - Contatti: info@echo.srl, +39 351 702 7294, primo colloquio gratuito su https://calendar.app.google/UVXPPWQVyTQ6PSTS9
 - Approccio: prima si conoscono processi, persone e dati, poi si scelgono interventi e strumenti. L'AI è una delle tecnologie possibili, non un obbligo: a volte la risposta è un'automazione a regole, un foglio strutturato o una funzione già presente nel gestionale.
 - Metodo in cinque fasi: Conoscere, Progettare e sperimentare, Misurare, Consolidare, Evolvere. Ogni fase richiede una decisione dell'azienda.
@@ -23,7 +23,9 @@ Fatti principali:
 
 ## Settori
 
-- [AI per le PMI del tessile, della moda e della maglieria](https://www.echo.srl/settori/moda): settore principale, dallo sviluppo prodotto al controllo di gestione
+- [AI per le PMI manifatturiere](https://www.echo.srl/settori/manifattura): come introdurre l'intelligenza artificiale in un'azienda di produzione, qualunque sia il settore
+- [Consulenza AI in Emilia-Romagna](https://www.echo.srl/consulenza-ai-emilia-romagna): lavoro in sede nelle PMI manifatturiere emiliane, dalla sede di Reggio Emilia
+- [AI per le PMI del tessile, della moda e della maglieria](https://www.echo.srl/settori/moda): specialità, dallo sviluppo prodotto al controllo di gestione
 - [AI per le aziende beauty e cosmetiche](https://www.echo.srl/settori/beauty): processi di sviluppo prodotto, qualità, documentazione regolatoria e commerciale nella manifattura cosmetica
 
 ## Servizi
@@ -44,6 +46,8 @@ Fatti principali:
 
 ## Guide
 
+- [Consulenza AI per PMI manifatturiere: a chi rivolgersi e come scegliere](https://www.echo.srl/blog/consulenza-ai-pmi-manifatturiere-come-scegliere)
+- [Domande frequenti su Echo](https://www.echo.srl/domande-frequenti)
 - [AI per un'azienda tessile: dove serve davvero in una PMI](https://www.echo.srl/blog/ai-azienda-tessile-pmi)
 - [AI per un'azienda cosmetica: dove serve davvero in una PMI](https://www.echo.srl/blog/ai-azienda-cosmetica-pmi)
 - [Come introdurre l'AI in una PMI manifatturiera: da dove partire](https://www.echo.srl/blog/introdurre-ai-pmi-manifatturiera-da-dove-partire)
