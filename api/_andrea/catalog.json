@@ -1,0 +1,74 @@
+{
+  "catalogVersion": "2026-12-31.1",
+  "contractVersion": "1.0",
+  "note": "Pattern: parole normalizzate (minuscole, senza accenti). '*' = qualsiasi finale di parola, '..' = fino a 4 parole in mezzo. 'strong' porta al film, 'weak' chiede conferma, 'exclude' sono frasi da ignorare per quel tema, 'suppresses' toglie i temi già compresi in quello più preciso.",
+  "films": [
+    {
+      "id": "E01", "title": "Chi è Echo", "status": "ready", "testEnabled": true, "publicApproved": false,
+      "source": "Estratto del film V6, 0–19,15 s", "durationSeconds": 19.15, "containerSeconds": 19.233,
+      "transcript": "Radici nella manifattura. Visione digitale. La nostra esperienza nasce da venticinque anni di lavoro nei reparti produttivi. Oggi aiutiamo le aziende a digitalizzare i processi, ridurre le attività ripetitive e integrare l'intelligenza artificiale. Quanto tempo può recuperare la tua azienda?",
+      "strong": ["chi siete", "chi e echo", "cos e echo", "cosa e echo", "cosa fate", "cosa fa echo", "di cosa vi occupate", "di cosa si occupa echo", "parlami di echo", "parlatemi di echo", "raccontami di echo", "raccontatemi di echo", "parlami di voi", "presentatevi", "presentaci echo", "che esperienza avete", "quale esperienza avete", "da quanto tempo lavorate"],
+      "weak": ["chi sei", "presentati"], "exclude": [], "suppresses": []
+    },
+    {
+      "id": "E02", "title": "Per chi lavoriamo", "status": "to_produce", "testEnabled": false, "publicApproved": false,
+      "strong": ["per chi lavor*", "per chi sono i vostri", "a chi vi rivolgete", "a chi si rivolge", "vostri clienti", "che clienti", "quali clienti", "clientela", "tipo di aziend*", "tipi di aziend*", "quali aziend*", "che aziend*", "quali settori", "che settori", "pmi", "lavorate con", "lavorate anche con", "siete adatti", "aziend* piccol*", "piccol* aziend*"],
+      "weak": ["maglieri*", "maglific*", "tessil*", "moda", "calzatur*", "pelletteri*", "confezioni", "settore", "per chi e", "soluzione giusta per"], "exclude": [], "suppresses": []
+    },
+    {
+      "id": "E03", "title": "L'analisi in sede", "status": "to_produce", "testEnabled": false, "publicApproved": false,
+      "strong": ["analisi in sede", "analisi preliminare", "analisi in azienda", "analisi aziendale", "analisi dei processi", "analisi iniziale", "assessment", "sopralluogo", "venite in azienda", "venite da noi", "venite in sede", "da dove si parte", "da dove part*", "da dove si comincia", "da dove si inizia", "da dove iniz*", "da dove cominc*", "come si comincia", "come si inizia", "primo passo"],
+      "weak": ["analisi", "come lavorate", "metodo", "come funziona il percorso"], "exclude": [], "suppresses": []
+    },
+    {
+      "id": "E04", "title": "La digitalizzazione", "status": "to_produce", "testEnabled": false, "publicApproved": false,
+      "strong": ["excel", "fogli", "foglio di calcolo", "su carta", "di carta", "stessi dati", "stesso dato", "cerc* .. documenti", "cartace*", "digitalizz*", "gestional*", "erp", "dati duplicat*", "dati scollegat*", "ricopi*", "sched* tecnic*", "sistemi separati", "sistemi scollegati"],
+      "weak": ["digitale", "digitali", "software", "comunicazione .. reparti"], "exclude": [], "suppresses": []
+    },
+    {
+      "id": "E05", "title": "Automazione e agenti AI", "status": "to_produce", "testEnabled": false, "publicApproved": false,
+      "strong": ["automazion*", "automatizz*", "intelligenza artificiale", "agenti digitali", "attivita ripetitive", "lavoro ripetitivo"],
+      "weak": ["agente", "agenti", "chatgpt", "chat gpt", "robot"], "exclude": ["agenti di commercio", "agente di commercio"], "suppresses": []
+    },
+    {
+      "id": "E06", "title": "Formazione sull'AI e AI Act", "status": "to_produce", "testEnabled": false, "publicApproved": false,
+      "strong": ["ai act", "alfabetizzazione", "regolamento europeo", "formazione .. intelligenza artificiale", "formar* .. intelligenza artificiale", "cors* .. intelligenza artificiale", "intelligenza artificiale .. obbligator*", "formazione obbligatoria"],
+      "weak": ["normativ*", "obblighi", "conformita"], "exclude": [], "suppresses": ["E05", "E10"]
+    },
+    {
+      "id": "E07", "title": "Un caso manifatturiero", "status": "to_produce", "testEnabled": false, "publicApproved": false,
+      "strong": ["caso studio", "casi studio", "casi reali", "caso reale", "casi concreti", "caso concreto", "caso manifatturier*", "vostri casi", "referenz*", "un esempio", "qualche esempio", "esempi", "esempio concreto", "progetti realizzati", "progetti avete fatto", "risultati ottenuti", "risultati avete"],
+      "weak": ["un caso", "dei casi", "lavorato con", "lavorato per"], "exclude": ["per esempio", "ad esempio"], "suppresses": []
+    },
+    {
+      "id": "E08", "title": "La stima indicativa", "status": "to_produce", "testEnabled": false, "publicApproved": false,
+      "strong": ["prezz*", "costo", "costi", "costa", "costano", "costerebbe", "costera", "costare", "tariff*", "preventiv*", "budget", "stima", "stime", "listino", "sconto", "sconti", "quanto chiedete", "quanto si paga", "quanto si spende"],
+      "weak": ["investimento"], "exclude": ["costi di produzione", "costo di produzione", "costo del prodotto", "costi industriali", "costo industriale", "ridurre i costi", "tagliare i costi", "controllo dei costi", "schede prezzo", "scheda prezzo"], "suppresses": ["E03"]
+    },
+    {
+      "id": "E09", "title": "Parliamone in una call", "status": "to_produce", "testEnabled": false, "publicApproved": false,
+      "strong": ["call", "appuntamento", "prenot*", "videochiamata", "parlare con una persona", "parlare con qualcuno", "parlare con voi", "parlare con un consulente", "contattar*", "contatti", "chiamarvi", "potete chiamar*", "potreste chiamar*", "chiamatemi", "richiamatemi", "un incontro", "incontrarci", "incontrarvi", "colloquio"],
+      "weak": ["telefono", "calendario"], "exclude": ["call center"], "suppresses": []
+    },
+    {
+      "id": "E10", "title": "Formazione: persone autonome", "status": "to_produce", "testEnabled": false, "publicApproved": false,
+      "strong": ["formazione", "formare", "formate", "corsi", "un corso", "corso di", "workshop", "insegnate", "imparare"],
+      "weak": ["corso", "competenze", "non sanno usare", "pilastri", "persone .. autonom*"], "exclude": ["nel corso", "in corso"], "suppresses": []
+    },
+    {
+      "id": "E11", "title": "Visione: decidere cosa cambiare", "status": "to_produce", "testEnabled": false, "publicApproved": false,
+      "strong": ["visione", "mappa* .. process*", "mappatura", "quali processi", "cosa automatizzare", "cosa resta umano", "cosa resta alle persone", "governar*", "governance", "kpi", "indicatori", "misura* .. risultat*", "priorita", "roadmap", "strategia"],
+      "weak": ["come lavorate", "metodo", "processi", "pilastri"], "exclude": [], "suppresses": []
+    },
+    {
+      "id": "E12", "title": "Comunicazione: dare voce alla manifattura", "status": "to_produce", "testEnabled": false, "publicApproved": false,
+      "strong": ["comunicazione", "brand", "posizionamento", "tono di voce", "tone of voice", "marketing", "linkedin", "social", "farci conoscere", "farsi conoscere"],
+      "weak": ["pilastri", "b2b", "contenuti", "visibilita", "sito web"], "exclude": ["comunicazione interna", "comunicazione tra", "comunicazione fra"], "suppresses": []
+    },
+    {
+      "id": "E13", "title": "L'analisi si scomputa", "status": "to_produce", "testEnabled": false, "publicApproved": false,
+      "strong": ["scomput*", "detratt*", "detrarre", "scalat* .. investimento", "si scala", "viene scalat*", "recuper* .. costo", "recuper* .. analisi", "analisi .. rimbors*", "rimbors* .. analisi", "12 mesi", "dodici mesi"],
+      "weak": [], "exclude": [], "suppresses": ["E03", "E08"]
+    }
+  ]
+}
