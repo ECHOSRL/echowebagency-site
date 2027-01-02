@@ -148,7 +148,7 @@ def parse_article(path: Path) -> dict:
 
 NAV = '''<nav aria-label="Navigazione principale">
   <a href="/" class="nav-logo" aria-label="Echo S.r.l., torna alla home">
-    <img src="/logo-on-cream.png" alt="Echo S.r.l.">
+    <img src="/logo-echo.png" width="767" height="205" alt="Echo S.r.l.">
   </a>
   <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-hidden="true" tabindex="-1"><label for="nav-toggle" class="nav-toggle" role="button" tabindex="0" aria-label="Apri il menu"><span></span><span></span><span></span></label>
   <ul class="nav-links" onclick="if(event.target.closest('a'))document.getElementById('nav-toggle').checked=false">
@@ -175,7 +175,7 @@ NAV = '''<nav aria-label="Navigazione principale">
 FOOTER = '''<footer>
   <div>
     <a href="/" class="footer-logo" aria-label="Echo S.r.l., torna alla home">
-      <img src="/logo-on-cream.png" alt="Echo S.r.l.">
+      <img src="/logo-echo.png" width="767" height="205" alt="Echo S.r.l.">
     </a>
     <p class="footer-slogan">Radici nella manifattura. Visione digitale.</p>
   </div>
@@ -190,7 +190,7 @@ FOOTER = '''<footer>
 </footer>'''
 
 
-def head(title: str, description: str, url: str, image: str = "/logo-on-cream.png",
+def head(title: str, description: str, url: str, image: str = "/logo-echo-quadrato.png",
         og_type: str = "website", article_json_ld: str = "") -> str:
     img_full = image if image.startswith("http") else f"{SITE}{image}"
     return f'''<!DOCTYPE html>
@@ -206,7 +206,7 @@ def head(title: str, description: str, url: str, image: str = "/logo-on-cream.pn
 <link rel="stylesheet" href="/styles.css">
 
 <link rel="canonical" href="{url}" />
-<link rel="icon" type="image/png" href="/logo-on-cream.png" />
+<link rel="icon" type="image/png" href="/logo-echo-quadrato.png" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
 <link rel="alternate" type="application/rss+xml" title="Blog Echo" href="/blog/feed.xml" />
 
@@ -250,7 +250,7 @@ def render_article(fm: dict) -> str:
         "publisher": {
             "@type": "Organization",
             "name": "Echo S.r.l.",
-            "logo": {"@type": "ImageObject", "url": f"{SITE}/logo-on-cream.png"},
+            "logo": {"@type": "ImageObject", "url": f"{SITE}/logo-echo-quadrato.png"},
         },
         "mainEntityOfPage": {"@type": "WebPage", "@id": url},
         "inLanguage": "it-IT",
@@ -460,6 +460,11 @@ def main():
     # Sitemap
     update_sitemap(articles)
     print(f"  ✓ sitemap.xml updated ({len(articles)} blog URLs)")
+
+    # Evidenziatore lime sulla parola chiave dei titoli
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from evidenze import tutte
+    tutte()
 
     print(f"\nBuilt {len(articles)} articles.")
 

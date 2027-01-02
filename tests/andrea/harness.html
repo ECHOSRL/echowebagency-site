@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="it">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><title>Banco di prova Andrea (senza grafica)</title></head>
+<body>
+<h1>Banco di prova: solo logica, nessuna grafica</h1>
+<label>Domanda <input id="q" maxlength="300"></label> <button id="chiedi">Chiedi</button> <button id="stop">Stop</button>
+<div id="proposte"></div>
+<p id="esito" role="status"></p>
+<video id="film" muted playsinline></video>
+<form id="f">
+  <label>Nome e ruolo <input name="nameRole"></label>
+  <label>Azienda <input name="companySite"></label>
+  <label>Email <input name="email"></label>
+  <label>Strumenti <input name="tools"></label>
+  <label><input type="checkbox" name="marketing"> Aggiornamenti</label>
+  <button id="invia">Conferma</button>
+</form>
+<p id="ricevuta" role="status"></p>
+<script src="/andrea-client.js"></script>
+<script>
+  const $ = (s) => document.querySelector(s), film = $('#film');
+  const ids = Array.from({ length: 13 }, (_, i) => 'E' + String(i + 1).padStart(2, '0'));
+  window.interruzioni = 0;
+  const sel = AndreaClient.creaSelettore({ idNoti: ids, videoPronti: ids, timeoutMs: 1500, interrompi() { film.pause(); film.removeAttribute('src'); film.load(); window.interruzioni++; } });
+  function mostra(r) {
+    if (!r) return;
+    $('#esito').textContent = r.kind + ' ' + r.ids.join('/');
+    $('#proposte').replaceChildren(...(r.kind === 'clarify' ? r.ids : []).map((id) => { const b = document.createElement('button'); b.textContent = id; b.onclick = () => sel.conferma(id).then(mostra); return b; }));
+    if (r.kind === 'video') { film.src = '/tests/andrea/tmp-film.webm'; film.play().catch(() => {}); }
+  }
+  $('#chiedi').onclick = () => sel.chiedi($('#q').value).then(mostra);
+  $('#stop').onclick = () => sel.stop();
+  const conf = AndreaClient.creaConferma({ timeoutMs: 1500 }), form = $('#f');
+  for (const [k, v] of Object.entries(conf.risposte() || {})) if (form[k]) form[k].type === 'checkbox' ? form[k].checked = v : form[k].value = v;
+  form.onsubmit = (e) => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(form)); d.marketing = form.marketing.checked; d.privacyVersion = 'test-v1';
+    conf.conferma(d).then((r) => {
+      $('#ricevuta').textContent = r.esito + ' ' + (r.receiptId || Object.keys(r.campi || {}).join(','));
+      if (r.calendario) { const a = document.createElement('a'); a.href = r.calendario; a.rel = 'noopener'; a.target = '_blank'; a.textContent = 'Scegli un orario'; $('#ricevuta').append(' ', a); }
+    });
+  };
+  window.conf = conf;
+</script>
+</body>
+</html>
