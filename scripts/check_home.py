@@ -183,7 +183,7 @@ def main():
     if not css_path.exists():
         errori.append("home.css non esiste")
     else:
-        css = css_path.read_text(encoding="utf-8")
+        css = (css_path.read_text(encoding="utf-8") + (ROOT / "video.css").read_text(encoding="utf-8"))
         usate = set()
         for attr in re.findall(r'class="([^"]+)"', sorgente):
             usate.update(attr.split())

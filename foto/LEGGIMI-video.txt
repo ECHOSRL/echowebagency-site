@@ -1,0 +1,5 @@
+Video in /video: dodici scene in bianco e nero, orizzontali (1280x720) e quadrate (-q, 800x800), create con AI il 2 gennaio 2027 partendo da foto vere.
+filato, maglieria, cartamodelli: reportage in maglieria (uso autorizzato).
+calzature: Pexels 13524778. pelletteria: Pexels 30902508. meccanica: Pexels 18845071.
+ufficio: Pexels 4622224. formazione: Pexels 36731568 (persone sostituite). controllo: Pexels 31031051. spedizioni: Pexels 6347513. visione: Pexels 7256902. comunicazione: Pexels 33428341.
+Le pagine si aggiornano con: python3 scripts/video.py
