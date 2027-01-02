@@ -31,7 +31,7 @@
 
 La pagina usa le regole direttamente nel browser (`andrea/scelta.js`, generato da `node scripts/andrea/scelta.js`): la domanda non viene inviata a nessun server. La rotta `/api/andrea/select` resta disponibile con il contratto 1.0.
 
-I film **non sono nel repository**, che è pubblico: vanno in `andrea/film/` (`E01.mp4`…`E13.mp4`, `grigio-E01.mp4`…`grigio-E13.mp4`, `grigio-attesa.mp4`) dopo l'approvazione. Senza film la pagina mostra la risposta scritta. «Prepara la call» compare solo in locale e sulle anteprime.
+I film sono in `andrea/film/`, approvati il 2 gennaio 2027: verticali (`E01.mp4`…`E13.mp4`), su grigio (`grigio-E01.mp4`…`grigio-E13.mp4`) e attesa (`grigio-attesa.mp4`). Se un film non si carica, la pagina mostra la risposta scritta. «Prepara la call» compare solo in locale e sulle anteprime.
 
     node --test tests/andrea/*.test.js
 
