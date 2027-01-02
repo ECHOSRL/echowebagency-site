@@ -8,7 +8,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <defs>
     <style>
-      .bg { fill: #F5F3EE; }
+      .bg { fill: #FFFFFF; }
       .accent-bar { fill: #C8E63C; }
       .eyebrow { font-family: 'Inter', sans-serif; font-size: 22px; font-weight: 600; letter-spacing: 4px; text-transform: uppercase; fill: #6B6B68; }
       .title { font-family: 'Playfair Display', Georgia, serif; font-size: 78px; font-weight: 500; fill: #111110; }

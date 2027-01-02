@@ -25,7 +25,9 @@ for (const [largo, alto] of [[1440, 900], [1024, 700], [390, 844], [320, 640]]) 
     const base = `http://127.0.0.1:${server.address().port}`;
     p.on('request', (r) => { if (r.method() !== 'GET') scritti.push(r.method() + new URL(r.url()).pathname); else if (!r.url().startsWith(base) && !/^(data|blob):|fonts\.g/.test(r.url())) esterni.push(r.url()); });
     await p.goto(base + '/');
-    assert.ok(await p.evaluate(() => v.muted || v.paused), 'nessun audio da solo');
+    assert.ok(await p.evaluate(() => v.paused && !v.currentSrc), 'nessun film prima della domanda');
+    assert.ok(!(await p.isVisible('.schermo')), 'Andrea non e\' in copertina');
+    await p.fill('#q', 'Che meteo fa domani?'); await p.press('#q', 'Enter'); assert.match(await p.textContent('#esito'), /^Non ho/); assert.ok(!(await p.isVisible('.schermo')));
     const grande = largo > 900;
     for (let i = 0; i < 13; i++) {
       const id = 'E' + String(i + 1).padStart(2, '0');
@@ -59,7 +61,7 @@ test('senza film la risposta arriva scritta', { skip: !chromium }, async () => {
       await p.goto(`http://127.0.0.1:${server.address().port}/`);
       await p.fill('#q', 'Usiamo Excel'); await p.press('#q', 'Enter');
       await p.waitForFunction(() => /non è disponibile/.test(esito.textContent));
-      assert.match(await p.textContent('#tras'), /Se cambiate una misura/); assert.ok(await p.isVisible('#tras'));
+      assert.match(await p.textContent('#tras'), /Se cambiate una misura/); assert.ok(await p.isVisible('#tras')); assert.ok(!(await p.isVisible('.schermo')));
     }
   } finally { await b.close(); server.close(); server.closeAllConnections(); }
 });

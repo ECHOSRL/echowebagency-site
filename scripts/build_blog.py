@@ -461,6 +461,11 @@ def main():
     update_sitemap(articles)
     print(f"  ✓ sitemap.xml updated ({len(articles)} blog URLs)")
 
+    # Evidenziatore lime sulla parola chiave dei titoli
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from evidenze import tutte
+    tutte()
+
     print(f"\nBuilt {len(articles)} articles.")
 
 
