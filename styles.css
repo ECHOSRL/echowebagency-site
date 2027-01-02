@@ -249,3 +249,6 @@ mark { color: inherit; background: linear-gradient(transparent 72%, #C8E63C 72%,
 .cta-section .btn-primary { background: var(--bg); color: var(--text); border-color: var(--bg); }
 .cta-section .btn-primary:hover { background: transparent; color: var(--bg); }
 .cta-section .btn-secondary { color: var(--bg); border-color: var(--bg); }
+/* Su telefono la tabella dei risultati scorre al suo interno, non tutta la pagina */
+@media (max-width: 600px) { .risultati-misurati { display: block; overflow-x: auto; } .recut-campi > * { min-width: 0; } .recut-campi input { width: 100%; min-width: 0; } }
+.two-col > * { min-width: 0; }

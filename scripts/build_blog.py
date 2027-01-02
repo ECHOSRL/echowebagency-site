@@ -465,6 +465,9 @@ def main():
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     from evidenze import tutte
     tutte()
+    # Video muti al posto delle foto
+    import video
+    video.tutte()
 
     print(f"\nBuilt {len(articles)} articles.")
 

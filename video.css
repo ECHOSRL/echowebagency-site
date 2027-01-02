@@ -1,0 +1,19 @@
+/* Impaginazione da giornale: al posto delle foto, video muti in bianco e nero. Il logo sta sempre in basso a destra. */
+.vid{position:relative;margin:0;background:#111}.vid video{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:16/9}.vid.q video{aspect-ratio:1}.vid::after{content:"";position:absolute;right:4%;bottom:16px;width:clamp(58px,13%,128px);aspect-ratio:767/205;background:url(/logo-echo-bianco.png) center/contain no-repeat;filter:drop-shadow(0 0 5px rgba(0,0,0,.55));pointer-events:none}.vid.q::after{width:clamp(58px,20%,110px)}
+.vid button{position:absolute;left:0;bottom:0;width:44px;height:44px;border:0;background:rgba(17,17,17,.72);cursor:pointer;padding:0}.vid button::before{content:"";position:absolute;left:17px;top:14px;border-left:12px solid #fff;border-block:8px solid transparent}.vid button.va::before{left:16px;top:15px;width:4px;height:14px;border:solid #fff;border-width:0 4px}.vid button:hover{background:#111}.vid button:focus-visible{outline:3px solid #C8E63C;outline-offset:-3px}
+.didascalia{font:400 13px/1.5 Inter,system-ui,sans-serif;color:#595959;margin:8px 0 0}
+/* pagine interne: apertura come un articolo, titolo e video affiancati */
+.page-hero.con-video{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(28px,4vw,64px);align-content:center;min-height:0;padding-bottom:3.5rem}.page-hero.con-video>*{grid-column:1}.page-hero.con-video>.breadcrumb{grid-column:1/-1}.page-hero.con-video>.apre{grid-column:2;grid-row:2/span 6;align-self:start;margin:0}.page-hero.con-video h1{font-size:clamp(2.3rem,3.9vw,3.9rem);overflow-wrap:break-word}
+.two-col .vid.q{margin-top:1.75rem;max-width:440px}
+/* sezioni come colonne di giornale */
+@media(min-width:901px){.two-col{gap:0}.two-col>*+*{border-left:1px solid #D6D6D6;padding-left:clamp(28px,4vw,64px)}.two-col>:first-child{padding-right:clamp(28px,4vw,64px)}}
+/* capolettera */
+.article-body>p:first-of-type::first-letter{font:500 4.1em/.8 "Playfair Display",Georgia,serif;float:left;padding:.08em .1em 0 0;color:#111}
+.article-body>p:first-of-type>strong:first-child{font-weight:inherit}
+/* blog: prima pagina */
+.article-list{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(28px,3.4vw,56px);border-top:3px double #111;padding-top:2rem!important}
+.article-list .article-card{grid-column:span 4;padding:0 0 2.5rem;margin-bottom:2rem;position:relative}.article-list .article-card .vid{margin-bottom:1rem}.article-list .article-card h2{font-size:clamp(1.3rem,1.7vw,1.7rem)}
+.article-list .article-card:first-child{grid-column:1/-1;display:grid;grid-template-columns:8fr 4fr;grid-template-rows:auto auto auto 1fr;column-gap:clamp(28px,3.4vw,56px)}.article-list .article-card:first-child .vid{grid-row:1/5;margin:0}.article-list .article-card:first-child>:not(.vid){grid-column:2;justify-self:start}.article-list .article-card:first-child h2{font-size:clamp(1.9rem,3vw,3rem);line-height:1.1}
+@media(min-width:901px){.article-list .article-card:not(:first-child):not(:nth-child(3n+2))::before{content:"";position:absolute;left:calc(clamp(28px,3.4vw,56px)/-2);top:0;bottom:2.5rem;border-left:1px solid #D6D6D6}}
+@media(max-width:900px){.page-hero.con-video,.article-list .article-card:first-child{display:block}.page-hero.con-video>.apre{margin-top:1.75rem}.article-list{padding-inline:1.5rem!important}.article-list .article-card{grid-column:1/-1}.article-list .article-card:first-child .vid{margin-bottom:1rem}.two-col .vid.q{max-width:none}}
+@media print{.vid button{display:none}}

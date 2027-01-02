@@ -65,3 +65,16 @@ test('senza film la risposta arriva scritta', { skip: !chromium }, async () => {
     }
   } finally { await b.close(); server.close(); server.closeAllConnections(); }
 });
+
+test('i video muti partono quando si vedono e si fermano', { skip: !chromium }, async () => {
+  const server = await require('../../scripts/andrea/server').avvia({ db: path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'home-')), 't.sqlite') }), b = await chromium.launch();
+  try {
+    const p = await b.newPage({ viewport: { width: 1280, height: 800 } }); p.setDefaultTimeout(8000);
+    for (const pagina of ['/', '/formazione-ai', '/blog/']) {
+      await p.goto(`http://127.0.0.1:${server.address().port}${pagina}`);
+      const v = p.locator('figure.vid video').first(); await v.scrollIntoViewIfNeeded();
+      await p.waitForFunction(() => document.querySelector('figure.vid video').currentTime > 0.1);
+      assert.ok(await v.evaluate((x) => x.muted)); await p.locator('figure.vid button').first().click(); assert.ok(await v.evaluate((x) => x.paused));
+    }
+  } finally { await b.close(); server.close(); server.closeAllConnections(); }
+});
